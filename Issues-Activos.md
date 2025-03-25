@@ -1,5 +1,16 @@
 # Issues Activos - Servicio MercadoPago
 
+## #5: Primer issue
+**Creado:** 2025-03-25T16:41:16+00:00
+
+**Milestone:** Start Up
+
+**Labels:** good first issue
+
+Sin descripción
+
+---
+
 ## #1: Feedback
 **Creado:** 2025-03-25T16:21:35+00:00
 
